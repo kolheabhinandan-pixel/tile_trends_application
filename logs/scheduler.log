@@ -3029,3 +3029,5 @@
 2026-12-23 07:45:40,678 - email_newsletter - ERROR - ❌ Failed to send email: Connection unexpectedly closed
 2026-12-24 07:48:39,172 - email_newsletter - INFO - Logo attached as CID inline image
 2026-12-24 07:48:39,386 - email_newsletter - ERROR - ❌ Failed to send email: Connection unexpectedly closed
+2026-12-25 08:00:50,768 - email_newsletter - INFO - Logo attached as CID inline image
+2026-12-25 08:00:51,093 - email_newsletter - ERROR - ❌ Failed to send email: Connection unexpectedly closed
