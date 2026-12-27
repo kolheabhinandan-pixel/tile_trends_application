@@ -1,0 +1,120 @@
+{
+  "date": "2026-12-27",
+  "title": "Tile Trends Newsletter - 2026-12-27",
+  "summary": "📊 Daily Tile Intelligence Report — 2026-12-27\n\nToday we tracked 6 tile trends from 4 sources across India and global markets.\n\n🇮🇳 India: 2 trends | 🌍 Global: 4 trends\n\n🔥 Top Category: General Trend (2 mentions)\n\n📈 Key Highlights:\n• 4 unique data sources monitored\n• 0 categories trending up\n• 0 high-priority trends detected\n\nThis report covers the latest developments in tile design, manufacturing, market growth, and innovation from 50+ sources including Google News, industry RSS feeds, and company websites.",
+  "top_trends": [
+    {
+      "title": "Faveker’s Tailor-Made Tiled Facade Brings Personality and Efficiency to the New Muskiz Secondary School",
+      "source": "ArchDaily Tiles",
+      "region": "Global",
+      "link": "",
+      "image_url": "https://snoopy.archdaily.com/images/archdaily/media/images/6904/6695/f582/e27b/7538/0f1f/slideshow/favekers-tailor-made-tiled-facade-brings-personality-and-efficiency-to-the-new-muskiz-secondary-school_14.jpg?1761896099&format=webp&width=640&height=580",
+      "summary": "",
+      "trend": "Elevation Tiles",
+      "timestamp": 1798357319.1969736,
+      "sentiment": "positive",
+      "priority": "medium",
+      "local_image": "images/img_20577af213ac.jpg"
+    },
+    {
+      "title": "Ceramics Forged in Light: A Spatial Translation of Circular Material Processes",
+      "source": "ArchDaily Tiles",
+      "region": "Global",
+      "link": "",
+      "image_url": "https://snoopy.archdaily.com/images/archdaily/media/images/6a04/81c2/fda2/da01/89bd/da21/slideshow/ceramics-forged-in-light-a-spatial-translation-of-circular-material-processes_1.jpg?1778680337&format=webp&width=640&height=580",
+      "summary": "",
+      "trend": "General Trend",
+      "timestamp": 1798357319.1965666,
+      "sentiment": "neutral",
+      "priority": "medium",
+      "local_image": "images/img_919d5341007c.jpg"
+    },
+    {
+      "title": "Best Tiles Company in India - Leading Tile Brand | Orientbell Tiles",
+      "source": "Orient Bell",
+      "region": "India",
+      "link": "https://www.orientbell.com/",
+      "image_url": "https://www.orientbell.com/twitterLogo.jpg",
+      "summary": "Orientbell is a leading tiles company in India with 48 years of trust, 2000+ stores and 4000+ tile designs with price. Try TriaLook 3D preview or shop tiles online today.",
+      "trend": "Tile Design & Trends",
+      "timestamp": 1798357245.6816518,
+      "sentiment": "positive",
+      "priority": "medium",
+      "local_image": "images/img_c13d05f6507a.jpg"
+    },
+    {
+      "title": "Casa Roca / PPAA",
+      "source": "ArchDaily Tiles RSS",
+      "region": "Global",
+      "link": "https://www.archdaily.com/1036822/casa-roca-ppaa",
+      "image_url": "",
+      "trend": "General Trend",
+      "timestamp": 1798282800.0,
+      "summary": "Casa Roca is located in Yosemite Lakes, a prime location offering exceptional natural surroundings and stunning views of the national park. This house was designed with the primary objective of maximizing these views and creating visual transparency.",
+      "sentiment": "positive",
+      "priority": "medium",
+      "local_image": "images/general_trend_0.jpg"
+    },
+    {
+      "title": "Reimagining Lisbon’s Azulejos: Regenerative Biomaterial Tiles from the Tagus River",
+      "source": "ArchDaily Tiles",
+      "region": "Global",
+      "link": "",
+      "image_url": "https://snoopy.archdaily.com/images/archdaily/media/images/68a9/27a1/325f/9301/8cf9/900b/slideshow/reimagining-lisbons-azulejos-regenerative-biomaterial-tiles-from-the-tagus-river_1.jpg?1755916236&format=webp&width=640&height=580",
+      "summary": "",
+      "trend": "Eco-Friendly & Sustainability",
+      "timestamp": 1798357319.1971755,
+      "sentiment": "neutral",
+      "priority": "low",
+      "local_image": "images/img_c52a5c72ebfd.jpg"
+    }
+  ],
+  "regional_insights": {
+    "India": {
+      "count": 2,
+      "top_category": "Tile Design & Trends",
+      "sources": [
+        "Orient Bell",
+        "Cera Sanitaryware"
+      ]
+    },
+    "Global": {
+      "count": 4,
+      "top_category": "General Trend",
+      "sources": [
+        "ArchDaily Tiles RSS",
+        "ArchDaily Tiles"
+      ]
+    }
+  },
+  "kpis": {
+    "total_trends": 6,
+    "total_sources": 4,
+    "by_category": {
+      "Tile Design & Trends": 1,
+      "Bath Fittings": 1,
+      "General Trend": 2,
+      "Elevation Tiles": 1,
+      "Eco-Friendly & Sustainability": 1
+    },
+    "by_region": {
+      "India": 2,
+      "Global": 4
+    },
+    "by_source": {
+      "Orient Bell": 1,
+      "Cera Sanitaryware": 1,
+      "ArchDaily Tiles": 3,
+      "ArchDaily Tiles RSS": 1
+    },
+    "by_priority": {
+      "medium": 4,
+      "low": 2
+    },
+    "by_sentiment": {
+      "positive": 3,
+      "neutral": 3
+    },
+    "trending_up": []
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "total_trends": 6,
+  "total_sources": 4,
+  "by_category": {
+    "Tile Design & Trends": 1,
+    "Bath Fittings": 1,
+    "General Trend": 2,
+    "Elevation Tiles": 1,
+    "Eco-Friendly & Sustainability": 1
+  },
+  "by_region": {
+    "India": 2,
+    "Global": 4
+  },
+  "by_source": {
+    "Orient Bell": 1,
+    "Cera Sanitaryware": 1,
+    "ArchDaily Tiles": 3,
+    "ArchDaily Tiles RSS": 1
+  },
+  "by_priority": {
+    "medium": 4,
+    "low": 2
+  },
+  "by_sentiment": {
+    "positive": 3,
+    "neutral": 3
+  },
+  "trending_up": []
+}
